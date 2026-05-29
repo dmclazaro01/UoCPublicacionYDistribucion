@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Práctica de Distribución de Vídeo</title>
+    <style>
+        /* Estilos generales de la página */
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f8f9fa;
+            color: #343a40;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 30px 20px;
+            line-height: 1.6;
+        }
+
+        /* Estilo para el título principal */
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            font-size: 2.5em;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 40px;
+        }
+
+        /* Estilo para los subtítulos */
+        h2 {
+            color: #2980b9;
+            font-size: 1.4em;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            background-color: #e9ecef;
+            padding: 10px 15px;
+            border-radius: 5px;
+            border-left: 5px solid #3498db;
+        }
+
+        /* Estilos para los reproductores de vídeo */
+        video {
+            display: block;
+            max-height: 100%; 
+            width: auto;
+            border-radius: 8px; 
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); 
+            background-color: #000; 
+            margin: 0 auto; 
+        }
+    </style>
+</head>
+<body>
+    <h1>Video de la PR</h1>
+
+    <h2>1. Sin controls</h2>
+    <video src="VideoPR.mp4" width="640" height="360"></video>
+
+    <h2>2. Autoplay + muted</h2>
+    <video src="VideoPR.mp4" autoplay muted controls width="640" height="360"></video>
+
+    <h2>3. Loop</h2>
+    <video src="VideoPR.mp4" loop autoplay muted controls width="640" height="360"></video>
+
+    <h2>4. Poster</h2>
+    <video src="VideoPR.mp4" poster="miniatura.jpg" controls width="640" height="360"></video>
+
+    <h2>5. Preload="auto"</h2>
+    <video src="VideoPR.mp4" preload="auto" controls width="640" height="360"></video>
+
+    <h2>6. Width y height personalizados</h2>
+    <video src="VideoPR.mp4" controls width="320" height="180"></video>
+
+</body>
+</html>
